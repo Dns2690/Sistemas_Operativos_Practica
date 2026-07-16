@@ -1,0 +1,16 @@
+4.	Cree una carpeta para el proyecto e ingrese a ella.
+mkdir practica-git
+cd practica-git
+5.	Inicialice un repositorio Git.
+git init
+6.	Cree un archivo de texto llamado notas.txt con cualquier contenido y agréguelo al área de preparación (staging). Lo puede crear también de manera grafica. 
+git add notas.txt
+7.	Confirme el cambio con un mensaje descriptivo.
+git commit -m "Agrega archivo inicial de notas"
+8.	Verifique el estado y el historial del repositorio.
+git status
+git log --oneline
+9.	Cree una nueva rama llamada practica y cámbiese a ella.
+git branch practica
+git checkout practica
+
